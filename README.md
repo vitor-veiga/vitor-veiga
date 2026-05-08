@@ -10,12 +10,15 @@ Sou estudante de Engenharia de Computação na UEPG e desenvolvedor WebGIS.
 
 ## Tecnologias
 - React
+- React Native
 - Python / Flask
 - JavaScript
+- TypeScript
 - PostgreSQL
-- Leaflet / OpenLayers
-- C / C++
+- MapLibreGL
 
 ## Projetos
 - WebGIS Guaraqueçaba
 - WebGIS Operação Rondon
+- WebGIS Conecta Rua
+- WebGIS Vale Ribeira
