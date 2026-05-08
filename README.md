@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**vitor-veiga/vitor-veiga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Engenharia de Computação na UEPG e desenvolvedor WebGIS.
 
-Here are some ideas to get you started:
+## Atualmente trabalhando com
+- Plataformas WebGIS para municípios do Paraná
+- React + Flask
+- APIs e visualização geoespacial
+- Sistemas para gestão pública
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+- React
+- Python / Flask
+- JavaScript
+- PostgreSQL
+- Leaflet / OpenLayers
+- C / C++
+
+## Projetos
+- WebGIS Guaraqueçaba
+- WebGIS Operação Rondon
